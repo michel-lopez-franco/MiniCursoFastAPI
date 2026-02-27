@@ -19,6 +19,10 @@ def home():
 
 ```bash
 uvicorn main:app --reload
+
+o
+
+fastapi dev main.py
 ```
 
 ## 3. Probar en navegador
@@ -55,5 +59,5 @@ def home():
 Crea una nueva ruta `/saludo` que regrese:
 
 ```json
-{"mensaje": "Bienvenido al curso"}
+{ "mensaje": "Bienvenido al curso" }
 ```
